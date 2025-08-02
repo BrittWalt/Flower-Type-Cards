@@ -1,0 +1,254 @@
+:root {
+    --main-color:  #0d073f;
+    --secondary-color: white;
+}
+
+@font-face {
+    font-family: 'Smithen';
+    src: url("Smithen_Script.ttf") format("ttf"),
+    url("Smithen-Script.woff") format("woff")
+}
+
+html {
+    min-height: 100%;
+    color: var(--main-color);
+    font-family: 'Smithen', sans-serif;
+}
+
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-image: url("pexels-fwstudio-33348-129733.jpg");
+    background-size: fill;
+}
+
+.title {
+    text-align: center;
+    font-weight: bolder;
+    font-size: 2.5rem;
+    text-shadow: 0 0 0.125rem
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.sect-1, .sect-2, .sect-3, .sect-4, .sect-5, .sect-6 {
+    height: 12.5rem;
+    width: 12.5rem;
+    padding-right: 1.25rem;
+    padding-left: 1.25rem;
+    padding-top: 1.25rem;
+    padding-bottom: 6.25rem;
+    background-color: var(--secondary-color);
+    margin-top: 1.875rem;
+    margin-bottom: 3.125rem;
+    background-image: url("sonny-mauricio-kIr8e-01eAw-unsplash.jpg");
+    background-size: cover;
+    box-shadow: 0.313rem 0.438rem 0.625rem 
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    box-shadow: 0.625rem 0.625rem inset
+}
+
+p {
+    text-align: center;
+    font-size: 3.125rem;
+    margin-top: 0.938rem;
+    transform: rotate(-10deg);
+}
+
+@keyframes swing{
+    0% {
+        transform: rotate(0deg);
+    }
+    25% {
+        transform: rotate(20deg);
+    }
+    75% {
+        transform: rotate(-20deg);
+    }
+    100% {
+        transform: rotate(0deg);
+    }
+}
+
+@keyframes swing-2{
+    0% {
+        transform: rotate(0deg);
+    }
+    25% {
+        transform: rotate(-20deg);
+    }
+    75% {
+        transform: rotate(20deg);
+    }
+    100% {
+        transform: rotate(0deg);
+    }
+}
+
+.sect-1, .sect-3, .sect-5{
+    animation: swing 5s infinite ease-in-out;
+    transform-origin: center;
+}
+
+.sect-2, .sect-4, .sect-6  {
+    animation: swing-2 5s infinite ease-in-out;
+    transform-origin: center;
+}
+
+footer {
+    text-align: center;
+}
+
+footer > a {
+    text-decoration: none;
+    font-size: 2.5rem;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: bold;
+}
+
+a:link, a:visited {
+    color: var(--main-color)
+}
+
+.copyright-header {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: bolder;
+}
+
+.credits {
+    text-align: center;
+    font-size: 1.875rem;
+}
+
+@media (min-width: 48rem) {
+    .container {
+        display: grid;
+        grid-template-columns: repeat(2, 15.625rem);
+        grid-template-rows: repeat(3, 1fr);
+        column-gap: 2.5rem
+    }
+
+    .sect-1 {
+        grid-row-start: 1;
+        grid-column-start: 1;
+    }
+
+    .sect-2 {
+        grid-row-start: 1;
+        grid-column-start: 2;
+    }
+
+    .sect-3 {
+        grid-row-start: 2;
+        grid-column-start: 1;
+    }
+
+    .sect-4 {
+        grid-row-start: 2;
+        grid-column-start: 2;
+    }
+
+    .sect-5 {
+        grid-row-start: 3;
+        grid-column-start: 1;
+    }
+
+    .sect-6 {
+        grid-row-start: 3;
+        grid-column-start: 2;
+    }
+}
+
+@media (min-width: 64rem) {
+    .container {
+        display: grid;
+        grid-template-columns: repeat(3, 15.625rem);
+        grid-template-rows: repeat(2, 1fr);
+        column-gap: 2.5rem;
+        place-items: center;
+    }
+
+    .sect-1 {
+        grid-row-start: 1;
+        grid-column-start: 1;
+    }
+
+    .sect-2 {
+        grid-row-start: 1;
+        grid-column-start: 2;
+    }
+
+    .sect-3 {
+        grid-row-start: 1;
+        grid-column-start: 3;
+    }
+
+    .sect-4 {
+        grid-row-start: 2;
+        grid-column-start: 1;
+    }
+
+    .sect-5 {
+        grid-row-start: 2;
+        grid-column-start: 2;
+    }
+
+    .sect-6 {
+        grid-row-start: 2;
+        grid-column-start: 3;
+    }
+}
+
+@media (min-width: 103.125rem) {
+    .container {
+        display: grid;
+        grid-template-columns: repeat(5, 13.75rem);
+        grid-template-rows: repeat(1, 1fr);
+        column-gap: 2.5rem;
+    }
+    .sect-1 {
+        grid-row-start: 1;
+        grid-column-start: 1;
+    }
+
+    .sect-2 {
+        grid-row-start: 1;
+        grid-column-start: 2;
+    }
+
+    .sect-3 {
+        grid-row-start: 1;
+        grid-column-start: 3;
+    }
+
+    .sect-4 {
+        grid-row-start: 1;
+        grid-column-start: 4;
+    }
+
+    .sect-5 {
+        grid-row-start: 1;
+        grid-column-start: 5;
+    }
+
+    .sect-6 {
+        grid-row-start: 1;
+        grid-column-start: 6;
+    }
+
+}
